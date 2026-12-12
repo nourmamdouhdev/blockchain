@@ -1,0 +1,14 @@
+{
+  "name": "blockchain-voting-platform",
+  "private": true,
+  "scripts": {
+    "migrate": "npm run migrate --prefix server",
+    "dev:chain": "npm run node --prefix contracts",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "test:contracts": "npm test --prefix contracts",
+    "test:server": "npm test --prefix server",
+    "test:integration": "npm run test:integration --prefix server",
+    "test": "npm run test:contracts && npm run test:server && npm run test:integration"
+  }
+}

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.pglite/
+server/.pglite/
+contracts/artifacts/
+contracts/cache/
+contracts/coverage/
+client/dist/
+*.log
+measurements.json
+.DS_Store

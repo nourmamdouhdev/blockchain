@@ -1,0 +1,17 @@
+process.env.NODE_ENV = 'test';
+process.env.CHAIN_MODE = 'mock';
+process.env.JWT_SECRET = 'test-jwt-secret';
+process.env.NATIONAL_ID_SALT = 'test-national-id-salt';
+process.env.OTP_TTL_SECONDS = '300';
+process.env.OTP_MAX_ATTEMPTS = '5';
+process.env.LOCKOUT_MINUTES = '15';
+process.env.TOKEN_TTL_SECONDS = '900';
+process.env.BCRYPT_ROUNDS = '4';
+process.env.ADMIN_EMAIL = 'admin@vote.local';
+process.env.ADMIN_PASSWORD = 'AdminPass123';
+process.env.ADMIN_NATIONAL_ID = '29001011234567';
+process.env.ADMIN_NAME = 'Election Admin';
+process.env.RELAYER_PRIVATE_KEY = '0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80';
+process.env.TOKEN_SIGNER_PRIVATE_KEY = '0x59c6995e998f97a5a0044966f0945389dc9e86dae88c7a8412f4603b6b78690d';
+delete process.env.DATABASE_URL;
+delete process.env.SMTP_HOST;
